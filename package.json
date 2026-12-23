@@ -26,7 +26,7 @@
 		"@tanstack/react-start": "latest",
 		"ai": "^7.0.118",
 		"classnames": "^2.5.1",
-		"parse5": "^8.0.1",
+		"parse5": "^8.1.1",
 		"posthog-js": "^1.434.15",
 		"react": "^19.3.0",
 		"react-dom": "^19.3.0",
